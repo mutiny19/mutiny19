@@ -1,29 +1,6 @@
 {
-  "lastUpdated": "2026-12-11T23:11:53.301249",
+  "lastUpdated": "2026-12-12T21:58:16.633326",
   "events": [
-    {
-      "title": "2026 Indy Hackers Holiday Social",
-      "description": "Indiana\u2019s publication for the latest in tech and innovation.",
-      "url": "https://techpoint.org/tech-events/2026-indy-hackers-holiday-social/",
-      "date": "2026-12-12T00:00:00",
-      "source": "TechPoint Indiana Events",
-      "location": {
-        "name": "Indianapolis",
-        "address": "Indianapolis, IN",
-        "lat": 39.7684,
-        "lng": -86.1581
-      },
-      "features": {
-        "free": false,
-        "food": false,
-        "appetizers": true,
-        "nonAlcoholDrinks": false,
-        "alcoholDrinks": false,
-        "captainForged": false
-      },
-      "organizer": "TechPoint Indiana Events",
-      "id": "8082684261197386311"
-    },
     {
       "title": "Plug-In Coffee Hour",
       "description": "Indiana\u2019s publication for the latest in tech and innovation.",
@@ -45,7 +22,7 @@
         "captainForged": false
       },
       "organizer": "TechPoint Indiana Events",
-      "id": "2314165737344072438"
+      "id": "2885745380560745434"
     },
     {
       "title": "Raw Footage to Real Content using AI",
@@ -68,7 +45,7 @@
         "captainForged": false
       },
       "organizer": "TechPoint Indiana Events",
-      "id": "8282781561587078086"
+      "id": "5131322986518341033"
     },
     {
       "title": "LEARN AT LAUNCH | The Power of Storytelling",
@@ -91,7 +68,7 @@
         "captainForged": false
       },
       "organizer": "TechPoint Indiana Events",
-      "id": "1136777957221607716"
+      "id": "6824709138683797961"
     },
     {
       "title": "Online AI Meetup",
@@ -114,7 +91,7 @@
         "captainForged": false
       },
       "organizer": "TechPoint Indiana Events",
-      "id": "8892665400183221482"
+      "id": "8905560973502435591"
     },
     {
       "title": "Rose-Hulman: 2027 Winter Career Fair",
@@ -137,7 +114,7 @@
         "captainForged": false
       },
       "organizer": "TechPoint Indiana Events",
-      "id": "1701070991379292924"
+      "id": "6555338594962977417"
     },
     {
       "title": "Certified Scrum Product Owner\u00ae (CSPO\u00ae)",
@@ -160,7 +137,7 @@
         "captainForged": false
       },
       "organizer": "TechPoint Indiana Events",
-      "id": "1787850336452936776"
+      "id": "5294267800540010509"
     },
     {
       "title": "1 Million Cups Indianapolis",
@@ -183,7 +160,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups Indianapolis",
-      "id": "3652955304375969925"
+      "id": "725729901317876655"
     },
     {
       "title": "1 Million Cups Indianapolis",
@@ -206,7 +183,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups Indianapolis",
-      "id": "3065472364573868831"
+      "id": "1546829052614243909"
     },
     {
       "title": "1 Million Cups Indianapolis",
@@ -229,7 +206,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups Indianapolis",
-      "id": "8721405158942139238"
+      "id": "8488129087609600870"
     },
     {
       "title": "1 Million Cups Indianapolis",
@@ -252,7 +229,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups Indianapolis",
-      "id": "7072931712645721696"
+      "id": "1003684532622008627"
     },
     {
       "title": "1 Million Cups Indianapolis",
@@ -275,7 +252,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups Indianapolis",
-      "id": "2843633930272330585"
+      "id": "2454935456732329509"
     },
     {
       "title": "1 Million Cups Indianapolis",
@@ -298,7 +275,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups Indianapolis",
-      "id": "6671902622177190025"
+      "id": "3204614604440452166"
     },
     {
       "title": "1 Million Cups Indianapolis",
@@ -321,7 +298,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups Indianapolis",
-      "id": "2581926136043430256"
+      "id": "2774850005330116775"
     },
     {
       "title": "1 Million Cups Indianapolis",
@@ -344,13 +321,13 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups Indianapolis",
-      "id": "169736097126848834"
+      "id": "2246607050131674151"
     },
     {
       "title": "1 Million Cups Indianapolis",
       "description": "Join entrepreneurs for coffee, conversation, and connections. Two startup presentations followed by community feedback and networking.",
       "url": "https://www.1millioncups.com/indy",
-      "date": "2027-08-11T09:00:00",
+      "date": "2027-08-18T09:00:00",
       "source": "1 Million Cups Indianapolis",
       "location": {
         "name": "Indianapolis",
@@ -367,7 +344,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups Indianapolis",
-      "id": "3258599344608273479"
+      "id": "6860057756675407446"
     },
     {
       "title": "1 Million Cups Indianapolis",
@@ -390,7 +367,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups Indianapolis",
-      "id": "7111113934385815648"
+      "id": "4962882936024535633"
     },
     {
       "title": "1 Million Cups Indianapolis",
@@ -413,7 +390,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups Indianapolis",
-      "id": "5739864819941389220"
+      "id": "8796874080855653780"
     },
     {
       "title": "1 Million Cups Indianapolis",
@@ -436,7 +413,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups Indianapolis",
-      "id": "4519984627282357382"
+      "id": "6794525109968062957"
     },
     {
       "title": "1 Million Cups Indianapolis",
@@ -459,7 +436,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups Indianapolis",
-      "id": "6605441538418447988"
+      "id": "2648119341946049409"
     },
     {
       "title": "1 Million Cups Indianapolis",
@@ -482,7 +459,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups Indianapolis",
-      "id": "4848367980465452473"
+      "id": "3422321963658243200"
     },
     {
       "title": "1 Million Cups South Bend",
@@ -505,7 +482,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups South Bend",
-      "id": "424899465575726140"
+      "id": "9006082883796887203"
     },
     {
       "title": "1 Million Cups South Bend",
@@ -528,7 +505,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups South Bend",
-      "id": "676053341612730684"
+      "id": "5186283548301794076"
     },
     {
       "title": "1 Million Cups South Bend",
@@ -551,7 +528,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups South Bend",
-      "id": "7154997806888733605"
+      "id": "3103101294290694949"
     },
     {
       "title": "1 Million Cups South Bend",
@@ -574,7 +551,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups South Bend",
-      "id": "5079256026682395664"
+      "id": "2262963072697321851"
     },
     {
       "title": "1 Million Cups South Bend",
@@ -597,7 +574,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups South Bend",
-      "id": "9120867493766726078"
+      "id": "1776369545724167065"
     },
     {
       "title": "1 Million Cups South Bend",
@@ -620,7 +597,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups South Bend",
-      "id": "1764556018495999570"
+      "id": "8337810803571518119"
     },
     {
       "title": "1 Million Cups South Bend",
@@ -643,7 +620,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups South Bend",
-      "id": "7918776636486094846"
+      "id": "7060856946553475332"
     },
     {
       "title": "1 Million Cups South Bend",
@@ -666,7 +643,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups South Bend",
-      "id": "7562941935314606313"
+      "id": "1806630985580288169"
     },
     {
       "title": "1 Million Cups South Bend",
@@ -689,7 +666,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups South Bend",
-      "id": "447106835369184879"
+      "id": "3358147420707949604"
     },
     {
       "title": "1 Million Cups South Bend",
@@ -712,7 +689,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups South Bend",
-      "id": "1419206274047970006"
+      "id": "5565880918261731114"
     },
     {
       "title": "1 Million Cups South Bend",
@@ -735,7 +712,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups South Bend",
-      "id": "4803580353390449402"
+      "id": "7129399181876863754"
     },
     {
       "title": "1 Million Cups South Bend",
@@ -758,7 +735,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups South Bend",
-      "id": "1332974976384581593"
+      "id": "1082773943865696245"
     },
     {
       "title": "1 Million Cups South Bend",
@@ -781,30 +758,7 @@
         "captainForged": false
       },
       "organizer": "1 Million Cups South Bend",
-      "id": "3639946518137178661"
-    },
-    {
-      "title": "Indy Winter Farmers Market",
-      "description": "",
-      "url": "https://16tech.com/event/indy-winter-farmers-market-16/",
-      "date": "2026-12-12T09:00:00",
-      "source": "16 Tech Innovation District",
-      "location": {
-        "name": "Indianapolis",
-        "address": "Indianapolis, IN",
-        "lat": 39.7684,
-        "lng": -86.1581
-      },
-      "features": {
-        "free": false,
-        "food": false,
-        "appetizers": false,
-        "nonAlcoholDrinks": false,
-        "alcoholDrinks": false,
-        "captainForged": false
-      },
-      "organizer": "16 Tech Innovation District",
-      "id": "1963069030201420236"
+      "id": "643932824412170913"
     },
     {
       "title": "Sassy Seniors",
@@ -827,7 +781,7 @@
         "captainForged": false
       },
       "organizer": "16 Tech Innovation District",
-      "id": "2946485405640711158"
+      "id": "5404898347530662644"
     },
     {
       "title": "Indy Winter Farmers Market",
@@ -850,7 +804,7 @@
         "captainForged": false
       },
       "organizer": "16 Tech Innovation District",
-      "id": "2590074464555259968"
+      "id": "2896980581007954995"
     },
     {
       "title": "Indy Winter Farmers Market",
@@ -873,7 +827,7 @@
         "captainForged": false
       },
       "organizer": "16 Tech Innovation District",
-      "id": "9062242572690742439"
+      "id": "5891104502744134242"
     },
     {
       "title": "Indy Winter Farmers Market",
@@ -896,7 +850,7 @@
         "captainForged": false
       },
       "organizer": "16 Tech Innovation District",
-      "id": "5748584885586548800"
+      "id": "6757323755830639616"
     },
     {
       "title": "Indy Winter Farmers Market",
@@ -919,7 +873,7 @@
         "captainForged": false
       },
       "organizer": "16 Tech Innovation District",
-      "id": "3094500406628056373"
+      "id": "7500857306849684113"
     },
     {
       "title": "Indy Winter Farmers Market",
@@ -942,7 +896,7 @@
         "captainForged": false
       },
       "organizer": "16 Tech Innovation District",
-      "id": "4708201232238770770"
+      "id": "2866169613469134962"
     },
     {
       "title": "Indy Winter Farmers Market",
@@ -965,7 +919,7 @@
         "captainForged": false
       },
       "organizer": "16 Tech Innovation District",
-      "id": "3968195542202378241"
+      "id": "6911127345256185628"
     },
     {
       "title": "Indy Winter Farmers Market",
@@ -988,7 +942,7 @@
         "captainForged": false
       },
       "organizer": "16 Tech Innovation District",
-      "id": "8422702082600191828"
+      "id": "4480816727904901265"
     },
     {
       "title": "Indy Winter Farmers Market",
@@ -1011,7 +965,7 @@
         "captainForged": false
       },
       "organizer": "16 Tech Innovation District",
-      "id": "8776355237834388352"
+      "id": "6046841843720055646"
     },
     {
       "title": "Indy Winter Farmers Market",
@@ -1034,7 +988,7 @@
         "captainForged": false
       },
       "organizer": "16 Tech Innovation District",
-      "id": "1763539639613253058"
+      "id": "2443181304064312082"
     },
     {
       "title": "Indy Winter Farmers Market",
@@ -1057,7 +1011,7 @@
         "captainForged": false
       },
       "organizer": "16 Tech Innovation District",
-      "id": "2498406178209291990"
+      "id": "8037223444265269850"
     },
     {
       "title": "Indy Winter Farmers Market",
@@ -1080,7 +1034,7 @@
         "captainForged": false
       },
       "organizer": "16 Tech Innovation District",
-      "id": "5641541333194764074"
+      "id": "2665639832358014763"
     },
     {
       "title": "Indy Winter Farmers Market",
@@ -1103,7 +1057,7 @@
         "captainForged": false
       },
       "organizer": "16 Tech Innovation District",
-      "id": "598049488066294143"
+      "id": "2051909960823731795"
     },
     {
       "title": "Indy Winter Farmers Market",
@@ -1126,7 +1080,7 @@
         "captainForged": false
       },
       "organizer": "16 Tech Innovation District",
-      "id": "5260772210526896050"
+      "id": "4283344824660243304"
     },
     {
       "title": "Indy Winter Farmers Market",
@@ -1149,7 +1103,7 @@
         "captainForged": false
       },
       "organizer": "16 Tech Innovation District",
-      "id": "5813547860321753018"
+      "id": "2092783739989483181"
     },
     {
       "title": "Indy Winter Farmers Market",
@@ -1172,7 +1126,7 @@
         "captainForged": false
       },
       "organizer": "16 Tech Innovation District",
-      "id": "6326861473866923796"
+      "id": "5664857239359182907"
     },
     {
       "title": "Indy Winter Farmers Market",
@@ -1195,7 +1149,7 @@
         "captainForged": false
       },
       "organizer": "16 Tech Innovation District",
-      "id": "3389841833220676121"
+      "id": "6463306906619771272"
     },
     {
       "title": "Indy Winter Farmers Market",
@@ -1218,7 +1172,7 @@
         "captainForged": false
       },
       "organizer": "16 Tech Innovation District",
-      "id": "7053769104614801625"
+      "id": "137133786396755834"
     },
     {
       "title": "Indy Winter Farmers Market",
@@ -1241,7 +1195,7 @@
         "captainForged": false
       },
       "organizer": "16 Tech Innovation District",
-      "id": "5165287216229157053"
+      "id": "5449971904462861973"
     },
     {
       "title": "Plug-In Coffee Hour",
@@ -1264,7 +1218,7 @@
         "captainForged": false
       },
       "organizer": "Launch Fishers",
-      "id": "7165950997771060234"
+      "id": "729831530757716376"
     },
     {
       "title": "Annual Holiday Sweet Swap",
@@ -1287,7 +1241,7 @@
         "captainForged": false
       },
       "organizer": "Launch Fishers",
-      "id": "5717628529814578205"
+      "id": "8856158089020544774"
     },
     {
       "title": "Free Cowork Friday: December 2026",
@@ -1310,7 +1264,7 @@
         "captainForged": false
       },
       "organizer": "Launch Fishers",
-      "id": "8013749524457325901"
+      "id": "1804710778244707714"
     },
     {
       "title": "LEARN AT LAUNCH | The Power of Storytelling",
@@ -1333,7 +1287,7 @@
         "captainForged": false
       },
       "organizer": "Launch Fishers",
-      "id": "6727597018989104805"
+      "id": "3777396770263855785"
     },
     {
       "title": "H7 Network, Carmel, IN",
@@ -1356,7 +1310,7 @@
         "captainForged": false
       },
       "organizer": "H7 Network Indianapolis Meetup",
-      "id": "8834212880057273443"
+      "id": "3185519048264066134"
     },
     {
       "title": "H7 Network, Westfield, IN",
@@ -1379,7 +1333,7 @@
         "captainForged": false
       },
       "organizer": "H7 Network Indianapolis Meetup",
-      "id": "5969221901982162225"
+      "id": "142563352444091271"
     },
     {
       "title": "H7 Network, Indianapolis, IN Senior",
@@ -1402,7 +1356,7 @@
         "captainForged": false
       },
       "organizer": "H7 Network Indianapolis Meetup",
-      "id": "2457201204991438211"
+      "id": "6407753320625118880"
     },
     {
       "title": "H7 Network, Fishers, IN",
@@ -1425,7 +1379,7 @@
         "captainForged": false
       },
       "organizer": "H7 Network Indianapolis Meetup",
-      "id": "8559524119633273714"
+      "id": "3105856269161161699"
     },
     {
       "title": "H7 Network, Noblesville, IN",
@@ -1448,7 +1402,7 @@
         "captainForged": false
       },
       "organizer": "H7 Network Indianapolis Meetup",
-      "id": "1088807201426995601"
+      "id": "535704467977778294"
     },
     {
       "title": "H7 Network, Carmel, IN",
@@ -1471,7 +1425,7 @@
         "captainForged": false
       },
       "organizer": "H7 Network Indianapolis Meetup",
-      "id": "3349341339809744917"
+      "id": "8775792343420847561"
     },
     {
       "title": "H7 Network, Westfield, IN",
@@ -1494,7 +1448,7 @@
         "captainForged": false
       },
       "organizer": "H7 Network Indianapolis Meetup",
-      "id": "7187017039063776135"
+      "id": "6823102007447650355"
     },
     {
       "title": "H7 Network, Indianapolis, IN Senior",
@@ -1517,7 +1471,7 @@
         "captainForged": false
       },
       "organizer": "H7 Network Indianapolis Meetup",
-      "id": "4644718781707080751"
+      "id": "8805486475653720458"
     },
     {
       "title": "H7 Network, Fishers, IN",
@@ -1540,7 +1494,7 @@
         "captainForged": false
       },
       "organizer": "H7 Network Indianapolis Meetup",
-      "id": "4184654311133012643"
+      "id": "1467138840226897579"
     },
     {
       "title": "H7 Network, Carmel, IN",
@@ -1563,7 +1517,7 @@
         "captainForged": false
       },
       "organizer": "H7 Network Indianapolis Meetup",
-      "id": "7879186271922486141"
+      "id": "6136945207687613263"
     },
     {
       "title": "Member Holiday Party!",
@@ -1586,30 +1540,7 @@
         "captainForged": false
       },
       "organizer": "MatchBOX Coworking Studio",
-      "id": "145522372907135297"
-    },
-    {
-      "title": "Non-Members",
-      "description": "Join artist and papermaker Haiden Roan to explore how we can collect plants for our very own backyards and turn them into paper! Learn how to break down your plant material into pulp and form sheets of handmade paper. A brief presentation on papermaking will be given then workshop attendees will get the remaining time to create their very own paper with hands-on guidance.",
-      "url": "?category=Non-Members",
-      "date": "2026-12-12T00:00:00",
-      "source": "Madjax Maker Force",
-      "location": {
-        "name": "Madjax Maker Force",
-        "address": "515 E Main St, Muncie, IN 47305",
-        "lat": 40.1935076,
-        "lng": -85.381463
-      },
-      "features": {
-        "free": false,
-        "food": false,
-        "appetizers": false,
-        "nonAlcoholDrinks": false,
-        "alcoholDrinks": false,
-        "captainForged": false
-      },
-      "organizer": "Madjax Maker Force",
-      "id": "7199083293646865979"
+      "id": "2409632467243827412"
     },
     {
       "title": "POTTERY PAINTING AT GUARDIAN BREWERY",
@@ -1632,7 +1563,30 @@
         "captainForged": false
       },
       "organizer": "Madjax Maker Force",
-      "id": "8613778877572373283"
+      "id": "7455585562826385128"
+    },
+    {
+      "title": "Non-Members",
+      "description": "Participants will design personalized sweatshirts using the Cricut cutting machine, scrap fabrics, and puff heat-transfer vinyl. Participants can choose a word, phrase, or short saying and create a custom design. They will watch the Cricut cut their designs before learning how to weed and apply the heat-transfer vinyl to their sweatshirts.",
+      "url": "?category=Non-Members",
+      "date": "2026-12-14T00:00:00",
+      "source": "Madjax Maker Force",
+      "location": {
+        "name": "Madjax Maker Force",
+        "address": "515 E Main St, Muncie, IN 47305",
+        "lat": 40.1935076,
+        "lng": -85.381463
+      },
+      "features": {
+        "free": false,
+        "food": false,
+        "appetizers": false,
+        "nonAlcoholDrinks": false,
+        "alcoholDrinks": false,
+        "captainForged": false
+      },
+      "organizer": "Madjax Maker Force",
+      "id": "8692081825426583880"
     },
     {
       "title": "Fishers Code & Coffee",
@@ -1655,7 +1609,7 @@
         "captainForged": false
       },
       "organizer": "Fishers Code and Coffee Meetup",
-      "id": "2081138790910771945"
+      "id": "505609782449065304"
     },
     {
       "title": "Fishers Code & Coffee",
@@ -1678,7 +1632,7 @@
         "captainForged": false
       },
       "organizer": "Fishers Code and Coffee Meetup",
-      "id": "6270299413768805049"
+      "id": "4483292869131125551"
     },
     {
       "title": "Fishers Code & Coffee",
@@ -1701,7 +1655,7 @@
         "captainForged": false
       },
       "organizer": "Fishers Code and Coffee Meetup",
-      "id": "6785729884923457108"
+      "id": "6074916128508698071"
     },
     {
       "title": "Fishers Code & Coffee",
@@ -1724,7 +1678,7 @@
         "captainForged": false
       },
       "organizer": "Fishers Code and Coffee Meetup",
-      "id": "4823623647704152739"
+      "id": "46900221754895625"
     },
     {
       "title": "Fishers Code & Coffee",
@@ -1747,7 +1701,7 @@
         "captainForged": false
       },
       "organizer": "Fishers Code and Coffee Meetup",
-      "id": "4269206648379960126"
+      "id": "1209726927424596706"
     },
     {
       "title": "Fishers Code & Coffee",
@@ -1770,7 +1724,7 @@
         "captainForged": false
       },
       "organizer": "Fishers Code and Coffee Meetup",
-      "id": "7026549271482348947"
+      "id": "3390317676360071264"
     },
     {
       "title": "Indy.rb - The Indianapolis Ruby Brigade Monthly Meetup",
@@ -1793,7 +1747,7 @@
         "captainForged": false
       },
       "organizer": "Indy.rb Ruby Brigade Meetup",
-      "id": "3897843852957574393"
+      "id": "8783195317830048574"
     },
     {
       "title": "January 2027 CINLUG Meeting \u2014 TBD",
@@ -1816,7 +1770,7 @@
         "captainForged": false
       },
       "organizer": "CINLUG Linux Users Group",
-      "id": "3244053357165462876"
+      "id": "4890110907205169192"
     }
   ]
 }
